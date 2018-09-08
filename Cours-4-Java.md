@@ -144,24 +144,28 @@ Les échanges d’informations entre les classes sont ensuite plus ou moins rest
 **********************************************************************************
 # Lexique
 ## Concepts
-Attributs (donné d’un objet)
-Classe (schéma d’objet)
-Constructeur (méthode pour créer un objet)
-Encapsulation (les objets gèrent leurs données en interne)
-Getters (méthode pour consulter des attributs)
-Méthode (suite d’instruction)
-Objet (entité principale de la POO)
-Programmation orientée objet (paradigme)
-Retours (données renvoyées par une méthode)
-Setters (méthode qui modifie un attribut)
-Types (nature d’une variable)
+|Concept|Signification|
+|-|-|
+|Attributs |donnée d’un objet|
+|Classe |schéma d’objet|
+|Constructeur |méthode pour créer un objet|
+|Encapsulation |les objets gèrent leurs données en interne|
+|Getters |méthode pour consulter des attributs|
+|Méthode |suite d’instruction|
+|Objet |entité principale de la POO|
+|Programmation orientée objet (paradigme|
+|Retours |données renvoyées par une méthode|
+|Setters |méthode qui modifie un attribut|
+|Types |nature d’une variable|
 
 ## Mots clefs
-class (permet de créer une classe)
-default (modificateur d’accès : accessible par les types similaires)
-new (pour créer un nouvel objet)
-private (modificateur d’accès : seul l’objet a accès aux données)
-protected (modificateur d’accès : default + heritage)
-public (modificateur d’accès : données libres)
-return (permet de retourner une variable)
-this (appel l’objet dans sa propre classe)
+|Mot-clé|Utilisation|
+|-|-|
+|class |permet de créer une classe|
+|default |modificateur d’accès : accessible par les types similaires|
+|new |pour créer un nouvel objet|
+|private |modificateur d’accès : seul l’objet a accès aux données|
+|protected |modificateur d’accès : default + heritage|
+|public |modificateur d’accès : données libres|
+|return |permet de retourner une variable|
+|this |appel l’objet dans sa propre classe)
