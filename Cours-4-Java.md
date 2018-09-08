@@ -2,21 +2,18 @@
 
 # Programmation Orientée Objet (POO)
 
-La programmation orientée objet est un paradigme de programmation, qui implique que chaque objet a une identité propre, des attributs et des comportements. En java, cela correspond ainsi à des objets appartenant à des classes avec des attributs et suivent des méthodes propres à ces classes.
-Ainsi nous allons les définir ci-dessous :
+La programmation orientée objet est un paradigme de programmation, qui implique que chaque objet a une identité propre, des attributs et des comportements. En java, cela correspond ainsi à des objets appartenant à des classes avec des attributs et suivent des méthodes propres à ces classes. Ainsi nous allons les définir ci-dessous.
 
 ## Classes
 
-Une classe est un schéma pour créer des objets. Les objets sont créés à l’aide d’un constructeur défini dans la classe.
-
+Une classe est un schéma pour créer des objets. Les objets sont créés à l’aide d’un constructeur défini dans la classe.  
 Elle est créé par : 
 
-- `Modif_accès class Nom_class{ contenus de la classe }`  
+* `Modif_accès class Nom_class{ contenus de la classe }`  
 
 ### Constructeur
 
-Le constructeur renseigne les valeurs des attributs lors de la création d’un objet.
-
+Le constructeur renseigne les valeurs des attributs lors de la création d’un objet.  
 Il possède le même nom que sa classe et est appelé par :
 
 - `new class(éventuels paramètres)`  
