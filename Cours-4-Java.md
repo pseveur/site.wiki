@@ -138,13 +138,16 @@ System.out.println(x.getTaille()==y.getTaille());
 }
 ```
 L’exécution du programme donne les résultats suivants :
-7
-Dans ce module nous avons découvert le principe de la programmation orientée objet et avons démantelé sa construction. Des classes servent de modèle à des objets : elles contiennent les différents attributs (informations pouvant appartenir aux objets) et méthodes (processus pouvant s’appliqués aux objets) et permettent ainsi de les créer via un constructeur.
+
+Dans ce module nous avons découvert le principe de la programmation orientée objet et avons démantelé sa construction. Des classes servent de modèle à des objets : elles contiennent les différents attributs (informations pouvant appartenir aux objets) et méthodes (processus pouvant s’appliquer aux objets) et permettent ainsi de les créer via un constructeur.
 Les échanges d’informations entre les classes sont ensuite plus ou moins restreints en fonction des usages voulus selon le principe d’encapsulation.
-**********************************************************************************
+
+
+***
+
 # Lexique
 ## Concepts
-|Concept|Signification|
+|**Concept**|**Signification**|
 |-|-|
 |Attributs |donnée d’un objet|
 |Classe |schéma d’objet|
@@ -159,7 +162,7 @@ Les échanges d’informations entre les classes sont ensuite plus ou moins rest
 |Types |nature d’une variable|
 
 ## Mots clefs
-|Mot-clé|Utilisation|
+|**Mot-clé**|**Utilisation**|
 |-|-|
 |class |permet de créer une classe|
 |default |modificateur d’accès : accessible par les types similaires|
