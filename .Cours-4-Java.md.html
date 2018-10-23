@@ -1,0 +1,200 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Strict//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>C:\Users\celine\git\site.wiki\.Cours-4-Java.md.html</title>
+
+<link href="file://E:/neon3/workspace/Dita/github-markdown.css" media="all" rel="stylesheet" type="text/css"/> 
+
+
+
+<script type="text/javascript">
+
+function getDocumentScrollTop() 
+{
+   var res = document.body.scrollTop || document.documentElement.scrollTop || window.pageYOffset || 0;
+   // alert(res);
+   return res;
+}
+
+function setDocumentScrollTop(ypos) 
+{
+	window.scrollTo(0, ypos);
+}
+
+</script>
+
+
+</head>
+<body class="markdown-body">
+<blockquote> 
+ <p>Java suit le paradigme de l’orient&eacute; objet, cela implique un certain nombre de principes &agrave; respecter et d’entit&eacute;s &agrave; d&eacute;finir pour organiser le code.</p> 
+</blockquote> 
+<h1> <a id="programmation-orient&eacute;e-objet-poo" class="anchor" href="#programmation-orient%C3%A9e-objet-poo" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Programmation Orient&eacute;e Objet (POO)</h1> 
+<p>La programmation orient&eacute;e objet est un paradigme de programmation, qui implique que chaque objet a une identit&eacute; propre, des attributs et des comportements. En java, cela correspond ainsi &agrave; des objets appartenant &agrave; des classes avec des attributs et suivent des m&eacute;thodes propres &agrave; ces classes. Ainsi nous allons les d&eacute;finir ci-dessous.</p> 
+<h2> <a id="classes" class="anchor" href="#classes" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Classes</h2> 
+<p>Une classe est un sch&eacute;ma pour cr&eacute;er des objets. Les objets sont cr&eacute;&eacute;s &agrave; l’aide d’un constructeur d&eacute;fini dans la classe.<br /> Elle est cr&eacute;&eacute; par :</p> 
+<ul> 
+ <li><code>Modif_acc&egrave;s class Nom_class{ contenus de la classe }</code></li> 
+</ul> 
+<h3> <a id="constructeur" class="anchor" href="#constructeur" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Constructeur</h3> 
+<p>Le constructeur renseigne les valeurs des attributs lors de la cr&eacute;ation d’un objet.<br /> Il poss&egrave;de le m&ecirc;me nom que sa classe et est appel&eacute; par :</p> 
+<ul> 
+ <li><code>new class(&eacute;ventuels param&egrave;tres)</code></li> 
+</ul> 
+<p>Il ne poss&egrave;de pas de valeur de retour et il est construit dans la classe par :</p> 
+<ul> 
+ <li><code>Nom_classe(param&egrave;tres){ attribut=valeur ; ... ; }</code></li> 
+</ul> 
+<p>Il peut en exister plusieurs dans une m&ecirc;me classe en fonction des param&egrave;tres renseign&eacute;s (overloading).</p> 
+<p>En outre, Java assure un constructeur par d&eacute;faut permettant de toujours cr&eacute;er des objets.</p> 
+<p>Cr&eacute;ation d’un objet :</p> 
+<p>L’objet est donc simplement cr&eacute;er &agrave; partir du constructeur par :</p> 
+<ul> 
+ <li><code>Class Nom_obj = new class(param&egrave;tre)</code></li> 
+</ul> 
+<p>Les attributs de l’objet peuvent ensuite &ecirc;tre consult&eacute;s et modifi&eacute;s par des getters et setters d&eacute;finies plus loin ou bien directement &agrave; partir de l’objet si ils sont publiques. Ils suivent les instructions des m&eacute;thodes de la classe &agrave; laquelle ils appartiennent, que nous allons d&eacute;finir maintenant.</p> 
+<h1> <a id="m&eacute;thode" class="anchor" href="#m%C3%A9thode" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>M&eacute;thode</h1> 
+<p>Une m&eacute;thode est une fonction propre &agrave; un objet qui d&eacute;finit un comportement. Elle est appel&eacute;e directement par :</p> 
+<ul> 
+ <li><code>objet.nom_meth()</code></li> 
+</ul> 
+<p>Elle peut &ecirc;tre appel&eacute;e plusieurs fois &agrave; n’importe quel moment du programme. Param&egrave;tres : Les diff&eacute;rents param&egrave;tres pouvant &ecirc;tre renseign&eacute;s dans une m&eacute;thode sont utilis&eacute;s dans la suite d’instructions de la m&eacute;thode. Ils sont renseign&eacute;s par Type_para Valeur_para. Type de valeur : On a notamment : byte, short, int, long, float, double, boolean, char,… Une variable peut &ecirc;tre stock&eacute;e dans un objet pour devenir une donn&eacute;e de celui-ci, la donn&eacute;e est alors ind&eacute;pendante des changements &agrave; post&eacute;riori de la variable. Type de retour: Les m&eacute;thodes peuvent ensuite renvoyer ou non une information, un pr&eacute;fix devant le nom de la m&eacute;thode indique le type de retour attendu : Void : aucun retour n’est attendu. Type &laquo; type &raquo; : La m&eacute;thode retourne une valeur de type &laquo; type &raquo;, pour appeler la variable &agrave; retourner on &eacute;crit : return nom_var, On peut diff&eacute;rencier un retour direct qui renvoie directement un attribut : static type nom() {return var} ou un retour avec param&egrave;tre qui fais des op&eacute;rations avec les valeurs du param&egrave;tre : static type1 nom(type2 var2,type3 var3,…) {instructions puis return var1+var2 par exemple} 3. Principe d’encapsulation La POO poss&egrave;de plusieurs principes clefs dont le principe d’encapsulation, pour le mettre en oeuvre en java nous avons besoin de restreindre l’acc&egrave;s des donn&eacute;es pour mieux l’encapsuler au sein des diff&eacute;rents objets. Modificateur d’acc&egrave;s : Ils sont valable pour les classes mais aussi pour chacun des attributs et m&eacute;thodes et en voici la liste : public: accessible par les autres classes 4 default : accessible seulement par les classes de type similaire protected : comme default mais les subclasses (classes filles) ont acc&egrave;s aux attributs private : accessible seulement dans la classe. Avec Le principe d’encapsulation les donn&eacute;es d’un objet ne sont accessibles uniquement par le biais de ce-dit objet. Cela est mis en place &agrave; l’aide de getters et setters. Getters : getNom() sera une m&eacute;thode qui retourne la valeur de la donn&eacute;e d’un objet. Elle sera d&eacute;finie par : public type_var getNom(){ return this.var } Setters : setNom(type variable) sera une m&eacute;thode qui modifie la donn&eacute;e d’un objet. Elle sera d&eacute;finie par : public void setNom(tye_var var) { this.var = var } this : R&eacute;f&egrave;re &agrave; l’objet en lui-m&ecirc;me au sein de sa propre classe. Il est utilis&eacute; dans la d&eacute;finition des setters et getters par exemple. R&eacute;f&eacute;rence : Toutes les donn&eacute;es sont associ&eacute;es &agrave; des r&eacute;f&eacute;rences. Elle renseigne l’emplacement m&eacute;moire d’une variable, d’un objet, ou d’une classe. Mots clefs : static est un mot-clef qui indique que la variable ou m&eacute;thode est commune &agrave; tous les objets d’une classe. On acc&egrave;de &agrave; une variable static par class.Variable. De m&ecirc;me pour une m&eacute;thode. Pour une variable statique on la met en majuscule en g&eacute;n&eacute;ral (Main est toujours statique). final est un mot clef qui indique que la variable n’est pas modifiable. 4. Paquets Principe Packages, on utilise des paquets pour &eacute;viter les conflits de nom entre les classes. C’est un groupement de classes et qui peut comporter des sous-paquets. Une classe d’un paquet est appel&eacute;e par import nom_paquet.nom_classe. Comme en python on peut faire import paquet.* Exemple : JDK contient de multiples classes &laquo; basiques &raquo;, Math en faisant partie. 5 La classe Math Math poss&egrave;de des m&eacute;thodes pr&eacute;d&eacute;finies pour les maths qu’on peut appeler &agrave; l’aide de Math.nom_method. On a plusieurs m&eacute;thodes comme : abs() (valeur absolu), ceil()(arrondi sup&eacute;rieur sous forme de double), floor()(arrondi inferieur), max()(maximum des param&egrave;tres), min()(minimum des param&egrave;tres), pow(val,exposant)(met la valeur &agrave; l’exposant renseign&eacute;e), sqrt() (racine carr&eacute;e), sin(), cos()… Exemple regroupant les notions : Cr&eacute;ons une classe Dog qui caract&eacute;rise ses objets par leur taille et nombre de pattes. Le nombre de patte &eacute;tant constant chez tous les chiens, on la d&eacute;clare non modifiable &agrave; l’aide de final. En revanche la taille d&eacute;pend de l’individu et ne doit pouvoir &ecirc;tre modifi&eacute;e que par des processus pr&eacute;cis correspondant &agrave; un vieillissement par exemple. Elle sera donc priv&eacute;e &agrave; la classe pour &eacute;viter des modifications incongrues notamment. Il faudra donc d&eacute;finir des setters et getters pour y acc&eacute;der. De plus nous pouvons ajouter une valeur inh&eacute;rente &agrave; tout objet de la classe mais qui peut &ecirc;tre modifi&eacute;e, prenons un compteur du nombre d’objet de la classe Dog par exemple. public class Dog { //nouvelle classe //attributs private double Taille; public static int NOMBRE; public final int nbr_pattes = 4; Il faut ensuite d&eacute;finir le constructeur de cette classe. A chaque nouvel objet sera associ&eacute; une taille correspondante et le nombre d’objet augmente de 1. On va donc faire ici appel &agrave; un setter qui sera d&eacute;fini plus bas. //Constructeur Dog(double x){ this.setTaille(x); NOMBRE++; } D&eacute;finissons enfin les m&eacute;thodes acc&eacute;dant &agrave; la taille. Elles sont publiques pour pouvoir &ecirc;tre appel&eacute;e dans une classe ext&eacute;rieure Un setter ne renvoi rien, il modifie seulement un attribut. Il est donc toujours de type void. Un getter au contraire renvoie l’information demand&eacute;e, il doit donc &ecirc;tre du type de la variable consid&eacute;r&eacute;e.</p> 
+<div class="highlight highlight-source-java">
+ <pre>  <span class="pl-c"><span class="pl-c">//</span>M&eacute;thodes</span>
+  <span class="pl-k">public</span> <span class="pl-k">void</span> setTaille(<span class="pl-k">double</span> x) {
+  <span class="pl-c1">this</span><span class="pl-k">.</span><span class="pl-smi">Taille</span><span class="pl-k">=</span>x;
+  }
+  <span class="pl-k">public</span> <span class="pl-k">double</span> getTaille() {
+  <span class="pl-k">return</span> <span class="pl-c1">this</span><span class="pl-k">.</span><span class="pl-smi">Taille</span>;
+  }
+}```
+<span class="pl-smi">Nous</span> avons ainsi d&eacute;fini une classe utilisable et pouvons tester son fonctionnement. <span class="pl-smi">Ainsi</span> cr&eacute;ons une seconde classe pour effectuer plusieurs tests.
+```java
+<span class="pl-k">public</span> <span class="pl-k">class</span> <span class="pl-en">myDog</span> {
+<span class="pl-k">public</span> <span class="pl-k">static</span> <span class="pl-k">void</span> <span class="pl-en">main</span>(<span class="pl-k">String</span>[] <span class="pl-v">args</span>) {
+<span class="pl-c"><span class="pl-c">//</span> Cr&eacute;ation d'un premier objet</span>
+<span class="pl-smi">Dog</span> d1 <span class="pl-k">=</span> <span class="pl-k">new</span> <span class="pl-smi">Dog</span>(<span class="pl-c1">1.0</span>);
+<span class="pl-c"><span class="pl-c">//</span>Il existe donc un objet de cette classe, NOMBRE vaut 1</span>
+<span class="pl-smi">System</span><span class="pl-k">.</span>out<span class="pl-k">.</span>println(<span class="pl-smi">Dog</span><span class="pl-c1"><span class="pl-k">.</span>NOMBRE</span>);
+<span class="pl-c"><span class="pl-c">//</span> Cr&eacute;ation d'un second objet</span>
+<span class="pl-smi">Dog</span> d2 <span class="pl-k">=</span> <span class="pl-k">new</span> <span class="pl-smi">Dog</span>(<span class="pl-c1">2.0</span>);
+<span class="pl-c"><span class="pl-c">//</span>Il existe maintenant 2 objets, NOMBRE vaut 2</span>
+<span class="pl-smi">System</span><span class="pl-k">.</span>out<span class="pl-k">.</span>println(<span class="pl-smi">Dog</span><span class="pl-c1"><span class="pl-k">.</span>NOMBRE</span>);
+<span class="pl-c"><span class="pl-c">//</span> Modifions les param&egrave;tres d'un objet &agrave; l'aide du setter d&eacute;fini</span>
+d1<span class="pl-k">.</span>setTaille(<span class="pl-c1">2.0</span>);
+<span class="pl-smi">System</span><span class="pl-k">.</span>out<span class="pl-k">.</span>println(d1<span class="pl-k">.</span>getTaille()); <span class="pl-c"><span class="pl-c">//</span>On v&eacute;rifier le changement &agrave; l'aide du getter</span>
+<span class="pl-c"><span class="pl-c">//</span>Les objets ont une adresse diff&eacute;rente, il ne sont pas &eacute;gaux dans un test d’&eacute;galit&eacute;</span>
+<span class="pl-smi">System</span><span class="pl-k">.</span>out<span class="pl-k">.</span>println(d1 <span class="pl-k">==</span> d2);
+<span class="pl-c"><span class="pl-c">//</span>il faut donc d&eacute;finir une m&eacute;thode pour comparer leur attributs</span>
+taille&eacute;gale(d1,d2);
+}
+<span class="pl-k">public</span> <span class="pl-k">static</span> void taille&eacute;<span class="pl-en">gale</span>(<span class="pl-smi">Dog</span> <span class="pl-v">x</span>, <span class="pl-smi">Dog</span> <span class="pl-v">y</span>) {
+<span class="pl-smi">System</span><span class="pl-k">.</span>out<span class="pl-k">.</span>println(x<span class="pl-k">.</span>getTaille()<span class="pl-k">==</span>y<span class="pl-k">.</span>getTaille());
+}
+}</pre>
+</div> 
+<p>L’ex&eacute;cution du programme donne les r&eacute;sultats suivants :</p> 
+<p>Dans ce module nous avons d&eacute;couvert le principe de la programmation orient&eacute;e objet et avons d&eacute;mantel&eacute; sa construction. Des classes servent de mod&egrave;le &agrave; des objets : elles contiennent les diff&eacute;rents attributs (informations pouvant appartenir aux objets) et m&eacute;thodes (processus pouvant s’appliquer aux objets) et permettent ainsi de les cr&eacute;er via un constructeur. Les &eacute;changes d’informations entre les classes sont ensuite plus ou moins restreints en fonction des usages voulus selon le principe d’encapsulation.</p> 
+<hr /> 
+<h1> <a id="lexique" class="anchor" href="#lexique" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Lexique</h1> 
+<h2> <a id="concepts" class="anchor" href="#concepts" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Concepts</h2> 
+<table> 
+ <thead> 
+  <tr> 
+   <th><strong>Concept</strong></th> 
+   <th><strong>Signification</strong></th> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td>Attributs</td> 
+   <td>donn&eacute;e d’un objet</td> 
+  </tr> 
+  <tr> 
+   <td>Classe</td> 
+   <td>sch&eacute;ma d’objet</td> 
+  </tr> 
+  <tr> 
+   <td>Constructeur</td> 
+   <td>m&eacute;thode pour cr&eacute;er un objet</td> 
+  </tr> 
+  <tr> 
+   <td>Encapsulation</td> 
+   <td>les objets g&egrave;rent leurs donn&eacute;es en interne</td> 
+  </tr> 
+  <tr> 
+   <td>Getters</td> 
+   <td>m&eacute;thode pour consulter des attributs</td> 
+  </tr> 
+  <tr> 
+   <td>M&eacute;thode</td> 
+   <td>suite d’instruction</td> 
+  </tr> 
+  <tr> 
+   <td>Objet</td> 
+   <td>entit&eacute; principale de la POO</td> 
+  </tr> 
+  <tr> 
+   <td>Programmation orient&eacute;e objet (paradigme</td> 
+   <td></td> 
+  </tr> 
+  <tr> 
+   <td>Retours</td> 
+   <td>donn&eacute;es renvoy&eacute;es par une m&eacute;thode</td> 
+  </tr> 
+  <tr> 
+   <td>Setters</td> 
+   <td>m&eacute;thode qui modifie un attribut</td> 
+  </tr> 
+  <tr> 
+   <td>Types</td> 
+   <td>nature d’une variable</td> 
+  </tr> 
+ </tbody> 
+</table> 
+<h2> <a id="mots-clefs" class="anchor" href="#mots-clefs" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Mots clefs</h2> 
+<table> 
+ <thead> 
+  <tr> 
+   <th><strong>Mot-cl&eacute;</strong></th> 
+   <th><strong>Utilisation</strong></th> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td>class</td> 
+   <td>permet de cr&eacute;er une classe</td> 
+  </tr> 
+  <tr> 
+   <td>default</td> 
+   <td>modificateur d’acc&egrave;s : accessible par les types similaires</td> 
+  </tr> 
+  <tr> 
+   <td>new</td> 
+   <td>pour cr&eacute;er un nouvel objet</td> 
+  </tr> 
+  <tr> 
+   <td>private</td> 
+   <td>modificateur d’acc&egrave;s : seul l’objet a acc&egrave;s aux donn&eacute;es</td> 
+  </tr> 
+  <tr> 
+   <td>protected</td> 
+   <td>modificateur d’acc&egrave;s : default + heritage</td> 
+  </tr> 
+  <tr> 
+   <td>public</td> 
+   <td>modificateur d’acc&egrave;s : donn&eacute;es libres</td> 
+  </tr> 
+  <tr> 
+   <td>return</td> 
+   <td>permet de retourner une variable</td> 
+  </tr> 
+  <tr> 
+   <td>this</td> 
+   <td>appel l’objet dans sa propre classe)</td> 
+  </tr> 
+ </tbody> 
+</table>
+</body>
+</html>
