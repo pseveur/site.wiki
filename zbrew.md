@@ -20,6 +20,6 @@ _zbrew_ s'attaque à ces problèmes en fournissant des services pour les fonctio
 
 - **Contrôle des conditions préalables** : les produits nécessitent d'autres logiciels pour fonctionner correctement. Avant d'installer le logiciel, il convient de vérifier que les produits sont disponibles, configurés correctement et qu'ils disposent du niveau de maintenance adéquat.
 - **Sécurité** : les produits nécessitent des modifications de sécurité pour fonctionner correctement. Les mises à jour de sécurité sont généralement effectuées par une personne différente sur un système de production (à déterminer... pas encore dans la base de code)
-- **Installation** : les produits nécessitent l'allocation de fichiers et la création de répertoires zFS avant de pouvoir effectuer un APPLY SMP/E.
+- **Installation** : les produits nécessitent l'allocation de fichiers et la création de répertoires zFS avant de pouvoir effectuer une application SMP/E.
 - **Configuration** : les produits doivent être configurés après l'installation du logiciel. Cette étape de configuration peut être aussi simple que l'exécution d'un programme de vérification de l'installation (IVP), mais en général, il y a plusieurs choses nécessaires pour configurer le logiciel.
 
