@@ -8,7 +8,7 @@ _zbrew_ vous permet de rechercher, sécuriser, installer et configurer des logic
 ***Philosophie de développement zbrew***
 
 1. L'automatisation est primordiale. La seule façon de réduire considérablement le temps est l'automatisation.
-2. Étant donné que notre philosophie est de travailler avec une approche normative automatisée, _zbrew_ doit définir son propre ensemble de _Best Practices_ pour l'installation et la configuration automatisées des logiciels z/OS afin d'atteindre la première place. 
+2. Étant donné que notre philosophie est de travailler avec une approche normative automatisée, _zbrew_ doit définir son propre ensemble de _Best Practices_ pour l'installation et la configuration automatisées des logiciels z/OS afin d'atteindre le premier point. 
 3. _zbrew_ ne sera pas utile avec une approche tout ou rien. _zbrew_ doit interagir avec l'installation et la configuration de logiciel traditionnelles. 
 4. _zbrew_ a besoin de feedback pour s'assurer que ces _Best Practices_ peuvent être appliquées sur les sites du monde réel.
 
